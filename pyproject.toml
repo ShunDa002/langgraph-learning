@@ -1,0 +1,19 @@
+[project]
+name = "langchain-crash-course"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "bs4==0.0.2",
+    "ipykernel>=7.3.0",
+    "langchain==0.2.10",
+    "langchain-chroma==0.1.2",
+    "langchain-community==0.2.10",
+    "langchain-groq==0.1.6",
+    "langchain-openai==0.1.17",
+    "pypdf==4.3.1",
+    "python-dotenv==1.0.1",
+    "unstructured==0.15.0",
+    "wikipedia==1.4.0",
+]
